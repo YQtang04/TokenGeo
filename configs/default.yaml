@@ -1,0 +1,39 @@
+# Canonical TokenGeo (AAAI-2027) default configuration
+# Strictly training-free, forward-only inference over frozen foundation models.
+
+geometry:
+  model: VGGT-1B
+  precision: bf16
+  token_merging: false
+  depth_conf_keep_ratio: 0.90
+  ground_plane_decile: 0.10
+  roi_percentiles: [2.0, 98.0]
+  canvas_size: 2048
+  target_size: 1024
+  gaussian_fill_sigmas: [0.8, 1.6, 3.2, 6.4, 12.8]
+  num_frames_multiframe: 14
+  reference_mode: first
+  natural_sort: true
+
+backbone:
+  model_name: dinov3_vitb16
+  weights_source: LVD-1689M
+  img_size: 512
+  grid_size: 32
+  patch_dim: 768
+  dtf_dim: 1536
+  crop_black_border_bev: true
+  black_threshold: 10
+  u1652_bev_fov: 0.55
+  sues200_bev_fov: 1.00
+
+matching:
+  rho: 0.8
+  sigma_ndc: 1.0
+  c4_angles: [0, 90, 180, 270]
+  symmetric_unfiltered: true
+  gallery_block_size: 128
+
+evaluation:
+  bootstrap_resamples: 10000
+  bootstrap_seed: 20261024
