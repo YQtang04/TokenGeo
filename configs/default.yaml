@@ -1,4 +1,4 @@
-# Canonical TokenGeo (AAAI-2027) default configuration
+# Canonical TokenGeo default configuration
 # Strictly training-free, forward-only inference over frozen foundation models.
 
 geometry:
@@ -24,7 +24,8 @@ backbone:
   dtf_dim: 1536
   crop_black_border_bev: true
   black_threshold: 10
-  u1652_bev_fov: 0.55
+  u1652_1f_bev_fov: 0.65
+  u1652_14f_bev_fov: 0.55
   sues200_bev_fov: 1.00
 
 matching:
