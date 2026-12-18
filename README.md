@@ -9,6 +9,7 @@
 *College of Artificial Intelligence, Nanjing University of Aeronautics and Astronautics*
 
 <p>
+  <a href="https://arxiv.org/abs/2612.25006"><img src="https://img.shields.io/badge/arXiv-2612.25006-B31B1B?style=flat-square" alt="arXiv:2612.25006"/></a>
   <img src="https://img.shields.io/badge/PyTorch-2.1%2B-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch"/>
   <img src="https://img.shields.io/badge/Setting-Training--Free%20%7C%20Zero--Shot-007EC6?style=flat-square" alt="Zero-Shot"/>
   <img src="https://img.shields.io/badge/Backbones-VGGT--1B%20%2B%20DINOv3-6F42C1?style=flat-square" alt="Backbones"/>
